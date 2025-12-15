@@ -1,0 +1,112 @@
+.container {
+  max-width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fafafa;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logout-btn {
+  float: right;
+  padding: 6px 14px;
+  border: none;
+  background-color: #c62828;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #9e1f1f;
+}
+
+.student-form {
+  margin-bottom: 25px;
+}
+
+.field {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 95%;
+  padding: 7px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-actions {
+  margin-top: 10px;
+}
+
+.form-actions button {
+  margin-right: 10px;
+  padding: 6px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-actions button[type='submit'] {
+  background-color: #1976d2;
+  color: white;
+}
+
+.form-actions button[type='button'] {
+  background-color: #757575;
+  color: white;
+}
+
+.form-actions button:hover {
+  opacity: 0.9;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table th,
+.students-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.students-table th {
+  background-color: #eeeeee;
+}
+
+.students-table button {
+  margin: 0 4px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.students-table button:first-child {
+  background-color: #0288d1;
+  color: white;
+}
+
+.students-table button:last-child {
+  background-color: #d32f2f;
+  color: white;
+}

@@ -1,0 +1,21 @@
+<h2>Login</h2>
+
+<p style="color: red">{{ error() }}</p>
+
+<input type="email" placeholder="Email" [ngModel]="email()" (ngModelChange)="email.set($event)" />
+
+<br /><br />
+
+<input
+  type="password"
+  placeholder="Password"
+  [ngModel]="password()"
+  (ngModelChange)="password.set($event)"
+/>
+
+<br /><br />
+
+<button (click)="login()">Login</button>
+
+<br /><br />
+<a routerLink="/register">Don't have an account? Register</a>

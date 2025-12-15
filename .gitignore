@@ -1,0 +1,32 @@
+############################
+# Angular / Node
+############################
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-error.log*
+.env
+
+############################
+# ASP.NET Core
+############################
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+############################
+# Visual Studio / VS Code
+############################
+.vscode/
+.idea/
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
